@@ -63,6 +63,9 @@ ExampleAttachments.syncedExample.set(entity, "this is the attached string!");
 // To get, pass instance of the targeted class
 String data = ExampleAttachments.syncedExample.get(entity);
 
-// To sync
-ExampleAttachments.syncedExample.setAndSyncFromClient(entity, "this is the same string on client and server!!");
+// To sync from client -> server (must also set it)
+ExampleAttachments.syncedExample.syncFromClient(entity, "this was set from client!");
+
+// To sync from server -> client (must also set it)
+ExampleAttachments.syncedExample.syncFromServer(serverPlayerEntity, entity, "this was set from server!");
 ```
