@@ -1,3 +1,5 @@
+Non-detailed wiki
+
 Entrypoint:
 ```
 "attachmentsapi:attachments": [
