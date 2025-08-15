@@ -25,7 +25,8 @@ public class ExampleAttachments implements AttachmentInitializer {
     */
     @Override
     public void declareAttachments(AttachmentDeclarer declarer) {
-        declarer.declareAttachment(exampleId , FabricLoader.getInstance().getMappingResolver().mapClassName("intermediary", "net.minecraft.class_1309"), Boolean.class, false);
+        declarer.declareAttachment(exampleId, FabricLoader.getInstance().getMappingResolver().mapClassName("intermediary", "net.minecraft.class_1309"), Boolean.class, false);
+        declarer.declareAttachment(syncedId, FabricLoader.getInstance().getMappingResolver().mapClassName("intermediary", "net.minecraft.class_1309"), String.class, "deafult");
     }
 
     @Override
